@@ -2,7 +2,7 @@
  * CMFloatAd
  *
  * Floating branding banner: hover to expand full contact details.
- * Modified for Exeter College by Simon Rundell, Dept of ITDD.
+ * Modified for Exeter College by Simon Rundell, Dept of Cybersecurity and Digital Technologies.
  *
  * Styling lives in src/index.css (classes prefixed cm-ad). Hover expansion and
  * the mobile layout are handled in CSS, so the component needs no state.
